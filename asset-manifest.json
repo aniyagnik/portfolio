@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/static/css/main.be9716ed.css",
+    "main.js": "/static/js/main.eecc0e4f.js",
+    "static/js/453.a7d99afe.chunk.js": "/static/js/453.a7d99afe.chunk.js",
+    "static/media/asy-removebg-preview.jpg": "/static/media/asy-removebg-preview.88905e5428898e31ea90.jpg",
+    "index.html": "/index.html",
+    "main.be9716ed.css.map": "/static/css/main.be9716ed.css.map",
+    "main.eecc0e4f.js.map": "/static/js/main.eecc0e4f.js.map",
+    "453.a7d99afe.chunk.js.map": "/static/js/453.a7d99afe.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.be9716ed.css",
+    "static/js/main.eecc0e4f.js"
+  ]
+}
