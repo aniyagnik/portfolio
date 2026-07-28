@@ -73,7 +73,7 @@ export const initialResumeData = {
     linkedin: "https://www.linkedin.com/in/anirudhyagnik/",
     github: "https://github.com/aniyagnik",
     leetcode: "https://leetcode.com/u/ani789yagnik/",
-    portfolio: "https://aniyagnik.github.io/",
+    portfolio: "https://aniyagnik.github.io/portfolio/",
     summary: "High-impact Full Stack & AI Engineer pursuing M.Tech in CSE at Netaji Subhas University of Technology (NSUT). Experienced in building scalable microservices, cloud infrastructure on Azure with Terraform & Kubernetes, and deploying state-of-the-art AI/ML models with FastAPI and React."
   },
   experience: [
