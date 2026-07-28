@@ -79,28 +79,11 @@ export const initialResumeData = {
   experience: [
     {
       id: "exp-1",
-      company: "Minds2Mentor Technology (Bangalore)",
-      location: "Remote",
-      role: "Software Development Engineer",
-      duration: "Recent",
-      type: "Full-Time",
-      description: "An e-commerce website based in Dubai to deliver items to customers from registered different companies.",
-      highlights: [
-        "Redesigned the UI with TypeScript, improving UX, reducing code length by 30%, and enhancing maintainability. Integrated Chart.js for better data visualization.",
-        "Optimized loading times by 25% through refactoring, tested 50+ API endpoints using Postman, and fixed bugs, improving API reliability by 30%.",
-        "Developed admin group privileges for 3+ user roles and implemented authentication using Passport.js.",
-        "Built 15+ REST API endpoints and business logic with Express.js and SQL, ensuring robust system functionality.",
-        "Created an interactive chatbot for quick order placement, reducing manual order processing time by 60%."
-      ],
-      skills: ["TypeScript", "React", "Express.js", "SQL", "Passport.js", "Chart.js", "Postman"]
-    },
-    {
-      id: "exp-2",
       company: "Rashi (New York)",
       location: "Remote",
       role: "Full-Stack AI Engineer",
       duration: "Recent",
-      type: "Full-Time",
+      type: "Intern",
       description: "Cloud-native AI infrastructure and multi-tenant SaaS engineering.",
       highlights: [
         "Managed cloud infrastructure using Terraform for IaC and automated resource provisioning in Azure.",
@@ -112,6 +95,23 @@ export const initialResumeData = {
         "Setup end-to-end workflow to upload the user datasets directly to azure storage account via SAS link with set expiry limit."
       ],
       skills: ["Terraform", "Azure", "AKS", "Kubernetes", "Docker", "Redis", "Prometheus", "Grafana", "MSAL/OAuth", "CI/CD"]
+    },
+    {
+      id: "exp-2",
+      company: "Minds2Mentor Technology (Bangalore)",
+      location: "Remote",
+      role: "Software Development Engineer",
+      duration: "Recent",
+      type: "Intern",
+      description: "An e-commerce website based in Dubai to deliver items to customers from registered different companies.",
+      highlights: [
+        "Redesigned the UI with TypeScript, improving UX, reducing code length by 30%, and enhancing maintainability. Integrated Chart.js for better data visualization.",
+        "Optimized loading times by 25% through refactoring, tested 50+ API endpoints using Postman, and fixed bugs, improving API reliability by 30%.",
+        "Developed admin group privileges for 3+ user roles and implemented authentication using Passport.js.",
+        "Built 15+ REST API endpoints and business logic with Express.js and SQL, ensuring robust system functionality.",
+        "Created an interactive chatbot for quick order placement, reducing manual order processing time by 60%."
+      ],
+      skills: ["TypeScript", "React", "Express.js", "SQL", "Passport.js", "Chart.js", "Postman"]
     }
   ],
   projects: [
